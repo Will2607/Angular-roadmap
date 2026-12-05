@@ -1,0 +1,24 @@
+# Angular Review
+
+A personal study repository for learning Angular by following the [Angular Developer Roadmap](https://roadmap.sh/angular).
+
+The repository holds written lessons. Each lesson explains one roadmap topic: what the idea is, why it exists, and why it matters in professional web development. Lessons are checked against the official Angular documentation and the Angular blog.
+
+## Learning methodology
+
+1. Follow the roadmap one topic at a time, in order.
+2. Read the conceptual lesson before writing application code.
+3. Prefer official Angular sources when a detail is historical or technical.
+4. Keep each lesson focused. Later topics are not pulled forward to fill gaps.
+
+This stage is documentation only. It does not contain an Angular application, exercises, or generated project files.
+
+## Roadmap source
+
+[roadmap.sh/angular](https://roadmap.sh/angular) — Angular Developer Roadmap.
+
+## Current lesson
+
+**01. Introduction to Angular — Angular and History**
+
+[Read the lesson](./01-introduction-to-angular/01-angular-and-history/README.md)

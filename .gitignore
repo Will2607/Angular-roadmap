@@ -1,0 +1,17 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# This repository is documentation. Ignore dependency and build output
+# if a later lesson generates them by accident.
+node_modules/
+dist/
+.angular/
+coverage/
+*.log
