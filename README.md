@@ -17,8 +17,14 @@ This stage is documentation only. It does not contain an Angular application, ex
 
 [roadmap.sh/angular](https://roadmap.sh/angular) — Angular Developer Roadmap.
 
-## Current lesson
+## Lessons
 
-**01. Introduction to Angular — Angular and History**
+### 01. Introduction to Angular
+
+**01.01 Angular and History**
 
 [Read the lesson](./01-introduction-to-angular/01-angular-and-history/README.md)
+
+**01.02 Angular Architecture**
+
+[Read the lesson](./01-introduction-to-angular/02-angular-architecture/README.md)
