@@ -28,3 +28,7 @@ This stage is documentation only. It does not contain an Angular application, ex
 **01.02 Angular Architecture**
 
 [Read the lesson](./01-introduction-to-angular/02-angular-architecture/README.md)
+
+**01.03 Setting up a New Project**
+
+[Read the lesson](./01-introduction-to-angular/03-setting-up-a-new-project/README.md)
