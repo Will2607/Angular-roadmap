@@ -32,3 +32,9 @@ This stage is documentation only. It does not contain an Angular application, ex
 **01.03 Setting up a New Project**
 
 [Read the lesson](./01-introduction-to-angular/03-setting-up-a-new-project/README.md)
+
+### 02. Components
+
+**02.01 Component Anatomy**
+
+[Read the lesson](./02-components/01-component-anatomy/README.md)
