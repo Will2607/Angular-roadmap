@@ -38,3 +38,7 @@ This stage is documentation only. It does not contain an Angular application, ex
 **02.01 Component Anatomy**
 
 [Read the lesson](./02-components/01-component-anatomy/README.md)
+
+**02.02 Creating Components**
+
+[Read the lesson](./02-components/02-creating-components/README.md)
