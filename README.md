@@ -42,3 +42,7 @@ This stage is documentation only. It does not contain an Angular application, ex
 **02.02 Creating Components**
 
 [Read the lesson](./02-components/02-creating-components/README.md)
+
+**02.03 Metadata**
+
+[Read the lesson](./02-components/03-metadata/README.md)
