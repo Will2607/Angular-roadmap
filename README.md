@@ -50,3 +50,7 @@ This stage is documentation only. It does not contain an Angular application, ex
 **02.04 Selector**
 
 [Read the lesson](./02-components/04-selector/README.md)
+
+**02.05 Template**
+
+[Read the lesson](./02-components/05-template/README.md)

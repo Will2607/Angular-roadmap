@@ -1,0 +1,22 @@
+<!--
+  Template for SubscriptionOverview.
+
+  The first three facts belong to this component's view. The final
+  element is the host of SubscriptionStatus. Angular matches
+  saas-subscription-status while compiling this template, then renders
+  that component's template inside the host.
+
+  Static content only. No inputs are passed to the child.
+-->
+<section>
+  <h2>Workspace subscription</h2>
+  <dl>
+    <dt>Plan</dt>
+    <dd>Operations</dd>
+    <dt>Billing cycle</dt>
+    <dd>Annual</dd>
+    <dt>Renewal</dt>
+    <dd>1 March 2027</dd>
+  </dl>
+  <saas-subscription-status></saas-subscription-status>
+</section>
