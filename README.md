@@ -46,3 +46,7 @@ This stage is documentation only. It does not contain an Angular application, ex
 **02.03 Metadata**
 
 [Read the lesson](./02-components/03-metadata/README.md)
+
+**02.04 Selector**
+
+[Read the lesson](./02-components/04-selector/README.md)
