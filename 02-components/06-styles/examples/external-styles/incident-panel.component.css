@@ -1,0 +1,39 @@
+/*
+  Styles for IncidentPanel.
+
+  incident-panel.component.ts names this file with styleUrl.
+  The rules describe this panel's view. They are not the
+  application's global stylesheet.
+*/
+.incident-panel {
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 1rem;
+  max-width: 28rem;
+  color: #1c2430;
+  background-color: #ffffff;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0;
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0;
+}
+
+.incident-severity {
+  font-weight: 700;
+}

@@ -1,0 +1,24 @@
+/*
+  Styles for TransactionStatus.
+
+  The custom properties are defined in global-styles.css. var() reads
+  them when that global stylesheet is part of the application. The
+  layout, the border, and the heading size belong to this component.
+*/
+.transaction-status {
+  border: 1px solid var(--fin-color-border);
+  padding: var(--fin-space-md);
+  max-width: 24rem;
+  color: var(--fin-color-text);
+  background-color: var(--fin-color-surface);
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+p {
+  margin: 0;
+  font-weight: 600;
+}

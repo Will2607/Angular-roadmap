@@ -1,0 +1,16 @@
+/*
+  Layout styles for AnalyticsDashboard.
+
+  Placement only. Visual treatment stays in the other stylesheet.
+  Listed second in styleUrls, so equal-specificity rules here come
+  later in source order.
+*/
+.analytics-dashboard {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.metric {
+  padding: 1rem;
+}

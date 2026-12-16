@@ -1,0 +1,35 @@
+/*
+  SCSS source for AppointmentCard.
+
+  $card-border and $card-padding are Sass variables. A Sass compiler
+  replaces them before the browser sees the file. They do not inherit
+  at runtime. Nesting under .appointment-card compiles to descendant
+  selectors such as .appointment-card h2.
+
+  A CSS custom property would remain in the output and inherit.
+  This file uses Sass variables on purpose, so the two mechanisms
+  stay distinct.
+*/
+$card-border: #d0d7de;
+$card-padding: 1rem;
+
+.appointment-card {
+  border: 1px solid $card-border;
+  border-radius: 6px;
+  padding: $card-padding;
+  max-width: 28rem;
+  color: #1c2430;
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.125rem;
+  }
+
+  dl {
+    margin: 0;
+  }
+
+  .location {
+    margin: 0.75rem 0 0;
+  }
+}

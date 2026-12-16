@@ -1,0 +1,25 @@
+/*
+  Shared tokens and typography for a financial application.
+
+  The file name does not register this stylesheet. In a real workspace
+  the build options list global stylesheets in the styles array. Until
+  that registration exists, these rules are only a file on disk.
+
+  Custom properties on :root are inherited by descendants when this
+  file is actually included in the application. Component styles can
+  read them with var().
+*/
+:root {
+  --fin-color-text: #1c2430;
+  --fin-color-surface: #ffffff;
+  --fin-color-border: #d0d7de;
+  --fin-space-md: 1rem;
+  --fin-font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  color: var(--fin-color-text);
+  font-family: var(--fin-font-family);
+  background-color: var(--fin-color-surface);
+}
