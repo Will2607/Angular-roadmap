@@ -62,3 +62,5 @@ This stage is documentation only. It does not contain an Angular application, ex
 **02.07 Standalone**
 
 [Read the lesson](./02-components/07-standalone/README.md)
+
+- [02.08. Imports](./02-components/08-imports/README.md)
