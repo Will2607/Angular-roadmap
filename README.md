@@ -58,3 +58,7 @@ This stage is documentation only. It does not contain an Angular application, ex
 **02.06 Styles**
 
 [Read the lesson](./02-components/06-styles/README.md)
+
+**02.07 Standalone**
+
+[Read the lesson](./02-components/07-standalone/README.md)
