@@ -66,3 +66,4 @@ This stage is documentation only. It does not contain an Angular application, ex
 - [02.08. Imports](./02-components/08-imports/README.md)
 - [02.09. Providers](./02-components/09-providers/README.md)
 - [02.10. ViewProviders](./02-components/10-view-providers/README.md)
+- [02.11. Encapsulation](./02-components/11-encapsulation/README.md)
