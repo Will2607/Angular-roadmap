@@ -67,3 +67,4 @@ This stage is documentation only. It does not contain an Angular application, ex
 - [02.09. Providers](./02-components/09-providers/README.md)
 - [02.10. ViewProviders](./02-components/10-view-providers/README.md)
 - [02.11. Encapsulation](./02-components/11-encapsulation/README.md)
+- [02.12. Change Detection](./02-components/12-change-detection/README.md)
