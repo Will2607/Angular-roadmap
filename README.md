@@ -71,3 +71,4 @@ This stage is documentation only. It does not contain an Angular application, ex
 ## 03. Modules
 
 - [03.01. Module Architecture](./03-modules/01-module-architecture/README.md)
+- [03.02. Creating Modules](./03-modules/02-creating-modules/README.md)
